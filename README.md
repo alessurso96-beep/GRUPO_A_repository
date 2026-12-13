@@ -15,7 +15,6 @@ Integrantes
 
 **Enlace**: https://scratch.mit.edu/projects/1450407548
 
----
 
 ## Proyecto 2-Amelia
 **Nombre del autor :** Amelia García Leyte
@@ -24,7 +23,6 @@ Integrantes
 
 **Enlace**: https://scratch.mit.edu/projects/1449598852
 
----
 
 ## Proyecto 3: Defensor Galáctico
 **Nombre del autor**: Juan Luis Ramos Martínez
