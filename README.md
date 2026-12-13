@@ -8,6 +8,9 @@ Integrantes
 * Juan Luis Ramos
 * Daniel Gutiérrez
 
+## Repositorio GIT
+**URL**: https://github.com/alessurso96-beep/GRUPO_A_repository/tree/main
+
 ## Proyecto 1
 **Nombre del autor**: Alessandra Urso
 
