@@ -15,6 +15,8 @@ Integrantes
 
 **Enlace**: https://scratch.mit.edu/projects/1450407548
 
+---
+
 ## Proyecto 2-Amelia
 **Nombre del autor :** Amelia García Leyte
 
@@ -22,31 +24,36 @@ Integrantes
 
 **Enlace**: https://scratch.mit.edu/projects/1449598852
 
+---
+
 ## Proyecto 3: Defensor Galáctico
 **Nombre del autor**: Juan Luis Ramos Martínez
 
 **Explicación del proyecto**:
 
-**1.- ¿Qué es?**
-Defensor Galáctico es un videojuego arcade espacial en 2D creado en Scratch. El jugador pilota una nave en la parte inferior de la pantalla para destruir asteroides enemigos, recoger estrellas de bonificación y sobrevivir antes de perder sus tres vidas. 
+#### **1.- ¿Qué es?**
+**Defensor Galáctico** es un videojuego arcade espacial en 2D creado en Scratch. El jugador pilota una nave en la parte inferior de la pantalla para destruir asteroides enemigos, recoger estrellas de bonificación y sobrevivir antes de perder sus tres vidas. 
 
-**2.- ¿Para qué sirve?**
-Más allá del entretenimiento: 
-* funciona como un proyecto didáctico para aplicar conceptos fundamentales de lógica de programación:
-- Clonación dinámica: Creación y eliminación de múltiples disparos y enemigos simultáneos sin duplicar objetos.
-- Control de flujo y eventos: Uso de bucles infinitos (por siempre), condicionales (si... entonces) y sincronización entre objetos.
-- Variables y aleatoriedad: Gestión de estado del juego (Puntos y Vidas) y generación de posiciones aleatorias para dar rejugabilidad.
+#### **2.- ¿Para qué sirve?**
+Además de ser un juego entretenido, funciona como un recurso educativo práctico para aprender y aplicar conceptos fundamentales de la lógica de programación:
+* **Clonación dinámica**: Creación y eliminación de múltiples disparos y enemigos simultáneos sin duplicar objetos.
+* **Control de flujo y eventos**: Uso de bucles (infinitos ó 'por siempre', 'repetir hasta'), condicionales ('si... entonces') y sincronización entre objetos.
+* **Gestión de estado y aleatoriedad**: Uso de variables para controlar la puntuación y las vidas, junto con generación de coordenadas aleatorias para aumentar la rejugabilidad.
 
-* Controles del programa
-- Flecha izquierda (←): Mueve la nave hacia la izquierda.
-- Flecha derecha (→): Mueve la nave hacia la derecha.
-- Barra espaciadora (Espacio): Dispara un rayo láser vertical (con un tiempo de recarga de 0.25 segundos entre disparos).
+#### **3.- Controles del programa**
+| Tecla | Acción | Descripción |
+| :--- | :--- | :--- |
+| **`←` (Flecha izquierda)** | Mover a la izquierda | Desplaza la nave horizontalmente hacia la izquierda (`-10` en X). |
+| **`→` (Flecha derecha)** | Mover a la derecha | Desplaza la nave horizontalmente hacia la derecha (`+10` en X). |
+| **`Espacio`** | Disparar láser | Crea un clon del rayo láser hacia arriba (con un tiempo de recarga de `0.25 s` entre disparos). |
 
-**Posibles mejoras futuras**
-- Dificultad progresiva: Incrementar la velocidad de caída y frecuencia de los asteroides cada vez que el jugador sume 100 puntos.
-- Efectos audiovisuales: Añadir efectos de sonido al disparar o impactar, música de fondo y animaciones de explosión.
-- Potenciadores (Power-ups): Incluir objetos especiales que otorguen disparo doble, disparos más rápidos o recuperación de vidas.
-- Records
+
+
+#### **4.- Posibles mejoras futuras**
+* **Dificultad progresiva**: Incrementar la velocidad de caída y frecuencia de los asteroides cada vez que el jugador sume 100 puntos.
+* **Efectos audiovisuales**: Añadir efectos de sonido al disparar o impactar, música de fondo y animaciones de explosión.
+* **Potenciadores (Power-ups)**: Incluir objetos especiales que otorguen disparo doble, disparos más rápidos o recuperación de vidas.
+* **Records**
 
 **Enlace**: https://scratch.mit.edu/projects/1450947341
 
