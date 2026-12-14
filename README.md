@@ -60,5 +60,26 @@ Además de ser un juego entretenido, funciona como un recurso educativo práctic
 
 **Explicacion del proyecto**: 
 
+#### **1.- ¿Qué es?**
+**Inflamelones** es un videojuego competitivo de 2 jugadores en 2D creado en Scratch. Tanto el jugador 1 como el jugador 2 tienen que esperar a que se ponga en verde la luz que cae desde arriba y pulsar repetidamente cada uno su tecla hasta que se explote la cabeza, el primero en conseguirlo gana. Se ha añadido la dificultad de que en cierto punto se van deshinchando las cabezas.
+
+#### **2.- ¿Para qué sirve?**
+Además de ser un juego entretenido, funciona como un recurso educativo práctico para aprender y aplicar conceptos fundamentales de la lógica de programación:
+* **Control de flujo y eventos**: Uso de bucles (infinitos ó 'por siempre', 'repetir hasta'), condicionales ('si... entonces') y sincronización entre objetos.
+* **Gestión de estado y aleatoriedad**: Uso de variables para controlar distintos eventos como el comienzo de deshinchar o cambios de disfraces.
+
+#### **3.- Controles del programa**
+| Tecla | Acción | Descripción |
+| :--- | :--- | :--- |
+| **`←` (Flecha izquierda)** | hinchar cabeza jugador 1 | Aumenta tamaño 0.5 y emite sonido (pop). |
+| **`→` (Flecha derecha)** | hinchar cabeza jugador 2| Aumenta tamaño 0.5 y emite sonido (zoop). |
+
+
+#### **4.- Posibles mejoras futuras**
+* **Efectos audiovisuales**: Añadir vibración a las cabezas cuando están cerca de explotar.
+* **Otros modos de juego**: Incluir tiempo límite y quien tenga mayor puntuación gana si no se explota ninguna cabeza (los mascadores de puntuación están visibles).
+* **Records**
+
+
 **Enlace**: https://scratch.mit.edu/projects/1450966211
 
